@@ -86,3 +86,10 @@ Outros editados: conferir frames antes de usar, caso apareça preço.
 @makinadaoficial aparece em 27/28/31: marcar o perfil se usar.
 
 ATENÇÃO (27/11, dona): o Mercadão NÃO vende "tábua de espetinho". As fotos de espetinhos na tábua (foto-12, 19, 30, 37 e frames de tábua do video-30) foram só para o lançamento. Pode usar a imagem do espetinho, mas nunca anunciar/oferecer "tábua", "monta a tábua" ou tábua como produto.
+
+## Adicionados em 29/11/2026 (dona)
+
+| Arquivo | Conteúdo | Uso |
+|---|---|---|
+| foto-76 | Bifes grossos com capa de gordura na grelha, brasa viva e fumaça (1449x2576, ótima qualidade) | feed/story apetite, ponto da carne, "na brasa", capa de carrossel |
+| video-54-panceta-pururuca-espeto-rua | 13 s, 1080x1920. Panceta pururuca no espeto em close; ao fundo rua/calçada com carros (fundo bagunçado — usar close/recortes, evitar no feed) | story happy hour panceta (qui/sex/sáb), abertura de reels |
