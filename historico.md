@@ -72,3 +72,4 @@
 | 2026-11-29 | story vídeo (sem som) | video-02 (gratinado saindo do forno) | stories/2026-11-29-1200-ainda-da-tempo-1330.mp4 | 18120208133087352 |
 | 2026-11-30 | feed carrossel (4) | foto-76 (capa) + banco: Unsplash photo-1602470520998, photo-1558030137, photo-1546964124 | feed/2026-11-30-bife-alto-1..4.jpg | 18110538710192515 |
 | 2026-11-30 | story vídeo (sem som) | video-55 (carne selada fatiando, 8–22 s) | stories/2026-11-30-1130-enquete-ponto-da-carne.mp4 | 18142468108640869 |
+| 2026-11-30 | story vídeo (sem som) | video-30 (espetinhos brasa, 8–17 s, sem marca d'água) | stories/2026-11-30-1630-espetinho-17h.mp4 | 18139245148735813 |
