@@ -70,3 +70,5 @@
 | 2026-11-29 | story vídeo (sem som) | video-44 (assados espeto giratório, 9–20 s) | stories/2026-11-29-0845-assados-domingo-encomende.mp4 | 18138198904736268 |
 | 2026-11-29 | story foto | foto-19 (espetinhos) | stories/2026-11-29-1030-espetinho-almoco-domingo.jpg | 18472925527191901 |
 | 2026-11-29 | story vídeo (sem som) | video-02 (gratinado saindo do forno) | stories/2026-11-29-1200-ainda-da-tempo-1330.mp4 | 18120208133087352 |
+| 2026-11-30 | feed carrossel (4) | foto-76 (capa) + banco: Unsplash photo-1602470520998, photo-1558030137, photo-1546964124 | feed/2026-11-30-bife-alto-1..4.jpg | 18110538710192515 |
+| 2026-11-30 | story vídeo (sem som) | video-55 (carne selada fatiando, 8–22 s) | stories/2026-11-30-1130-enquete-ponto-da-carne.mp4 | 18142468108640869 |
