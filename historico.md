@@ -75,3 +75,4 @@
 | 2026-11-30 | story vídeo (sem som) | video-30 (espetinhos brasa, 8–17 s, sem marca d'água) | stories/2026-11-30-1630-espetinho-17h.mp4 | 18139245148735813 |
 | 2026-11-30 | story foto | foto-37 (espetinhos, sem garrafa) | stories/2026-11-30-1930-espetinho-segunda-noite.jpg | 18110102480354473 |
 | 2026-12-01 | story foto | banco: Unsplash photo-1508615263227 (dica teste da mão/brasa) | stories/2026-12-01-1130-dica-teste-da-mao-brasa.jpg | 18141256969679301 |
+| 2026-12-01 | story vídeo (sem som) | video-40 (EDITADO espetinho Denver cru + "hoje na brasa a partir das 17h") | stories/2026-12-01-1630-espetinho-denver-17h.mp4 | 18649192150023141 |
