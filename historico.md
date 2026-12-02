@@ -77,3 +77,5 @@
 | 2026-12-01 | story foto | banco: Unsplash photo-1508615263227 (dica teste da mão/brasa) | stories/2026-12-01-1130-dica-teste-da-mao-brasa.jpg | 18141256969679301 |
 | 2026-12-01 | story vídeo (sem som) | video-40 (EDITADO espetinho Denver cru + "hoje na brasa a partir das 17h") | stories/2026-12-01-1630-espetinho-denver-17h.mp4 | 18649192150023141 |
 | 2026-12-01 | story foto | foto-39 (espetinho) | stories/2026-12-01-1930-espetinho-terca-noite.jpg | 18000608874052707 |
+| 2026-12-02 | feed carrossel (5) | banco: Unsplash photo-1607623814075, 1615937657715, 1529193591184, 1606728035253 + arte da marca | feed/2026-12-02-tempero-1..5.jpg | 18399421804161399 |
+| 2026-12-02 | story foto | foto-65 (temperados) | stories/2026-12-02-1130-bastidor-temperado-da-casa.jpg | 17914635645568879 |
