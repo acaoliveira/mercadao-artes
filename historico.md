@@ -79,3 +79,4 @@
 | 2026-12-01 | story foto | foto-39 (espetinho) | stories/2026-12-01-1930-espetinho-terca-noite.jpg | 18000608874052707 |
 | 2026-12-02 | feed carrossel (5) | banco: Unsplash photo-1607623814075, 1615937657715, 1529193591184, 1606728035253 + arte da marca | feed/2026-12-02-tempero-1..5.jpg | 18399421804161399 |
 | 2026-12-02 | story foto | foto-65 (temperados) | stories/2026-12-02-1130-bastidor-temperado-da-casa.jpg | 17914635645568879 |
+| 2026-12-02 | story vídeo (sem som) | video-01 (0–12 s, churrasqueira) | stories/2026-12-02-1630-espetinho-17h.mp4 | 18423060127084357 |
