@@ -81,3 +81,4 @@
 | 2026-12-02 | story foto | foto-65 (temperados) | stories/2026-12-02-1130-bastidor-temperado-da-casa.jpg | 17914635645568879 |
 | 2026-12-02 | story vídeo (sem som) | video-01 (0–12 s, churrasqueira) | stories/2026-12-02-1630-espetinho-17h.mp4 | 18423060127084357 |
 | 2026-12-02 | story foto | foto-30 (espetinhos) | stories/2026-12-02-1930-espetinho-quarta-noite.jpg | 18150882499602466 |
+| 2026-12-03 | story foto | foto-53 (Denver marmoreio) | stories/2026-12-03-1130-curiosidade-marmoreio.jpg | 18137428858858408 |
