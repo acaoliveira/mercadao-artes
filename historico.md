@@ -84,3 +84,4 @@
 | 2026-12-03 | story foto | foto-53 (Denver marmoreio) | stories/2026-12-03-1130-curiosidade-marmoreio.jpg | 18137428858858408 |
 | 2026-12-03 | story vídeo (sem som) | video-54 (panceta pururuca espeto) | stories/2026-12-03-1630-espetinho-panceta-17h.mp4 | 17958996138306157 |
 | 2026-12-03 | reels (30 s, sem som) — collab Austral | video-18, video-19 + foto-14 (D.V. Catena) | reels/2026-12-03-carne-gorda-pede-tinto-austral.mp4 | 18128207972489765 |
+| 2026-12-03 | story foto | foto-36 (espetinhos brasa) | stories/2026-12-03-1930-quinta-quase-sexta.jpg | 18123955963783084 |
