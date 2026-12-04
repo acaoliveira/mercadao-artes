@@ -86,3 +86,4 @@
 | 2026-12-03 | reels (30 s, sem som) — collab Austral | video-18, video-19 + foto-14 (D.V. Catena) | reels/2026-12-03-carne-gorda-pede-tinto-austral.mp4 | 18128207972489765 |
 | 2026-12-03 | story foto | foto-36 (espetinhos brasa) | stories/2026-12-03-1930-quinta-quase-sexta.jpg | 18123955963783084 |
 | 2026-12-04 | story vídeo (sem som) | foto-07 + video-24 + video-52 (frango + acompanhamento) | stories/2026-12-04-1130-encomenda-frango-maionese-sabado.mp4 | 18172046296485857 |
+| 2026-12-04 | story foto | foto-12 (espetinhos, recorte topo) | stories/2026-12-04-1630-sextou-espetinho-panceta-17h.jpg | 17994597147099216 |
