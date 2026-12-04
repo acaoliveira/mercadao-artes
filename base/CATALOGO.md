@@ -8,6 +8,8 @@
 > 3. **SÁBADO FECHA ÀS 19H30 (dona, 28/11).** Nada de story/post no sábado à noite chamando pra casa. Último story de sábado no máximo ~16h30 ("aberto até 19h30").
 > 4. **Não repetir o mesmo tipo de story do sábado anterior** (ex.: música/roda no deck, mesma foto no mesmo horário). Conferir o sábado anterior no historico.md antes de montar.
 
+> 5. **CAMPANHA CARDÁPIO DE NATAL 2026 (dona, 04/12) — de 05/12 até 23/12.** Exceção à regra "sem preço": o cardápio de Natal PODE sair com os preços, porque é material oficial aprovado pela dona. Detalhes, preços e grade em `base/campanhas/natal-2026/CAMPANHA.md`. Fora dessa campanha, continua valendo NADA DE PREÇO.
+
 Material bruto para stories, feed e reels. Fotos em `base/fotos/`, vídeos em `base/videos/`.
 Ao usar um item, registre em `historico.md` (data, formato, arquivo). Não repita o mesmo
 item em menos de 7 dias.
