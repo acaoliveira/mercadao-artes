@@ -91,3 +91,4 @@
 | 2026-12-04 | story vídeo (sem som) | video-08 + video-04 (panceta pururuca + espetinhos brasa) | stories/2026-12-04-1930-sexta-noite-panceta-espetinho.mp4 | 18113259026218352 |
 | 2026-12-05 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18033816320861139 |
 | 2026-12-05 | story foto | foto-34 (carne assada, assados pra levar + encomenda) | stories/2026-12-05-0900-assados-sabado-leva-pra-casa.jpg | 18084844553448376 |
+| 2026-12-05 | feed imagem 🎄 campanha Natal (fixar no perfil) | base/campanhas/natal-2026/cardapio-natal-feed.jpg (arte oficial) | base/campanhas/natal-2026/cardapio-natal-feed.jpg | 18021405881745411 |
