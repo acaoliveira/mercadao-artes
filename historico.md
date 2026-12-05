@@ -89,3 +89,5 @@
 | 2026-12-04 | story foto | foto-12 (espetinhos, recorte topo) | stories/2026-12-04-1630-sextou-espetinho-panceta-17h.jpg | 17994597147099216 |
 | 2026-12-04 | feed carrossel (3) | foto-20, foto-27 + arte da marca | feed/2026-12-04-sextou-chopp-1..3.jpg | 18015057485995791 |
 | 2026-12-04 | story vídeo (sem som) | video-08 + video-04 (panceta pururuca + espetinhos brasa) | stories/2026-12-04-1930-sexta-noite-panceta-espetinho.mp4 | 18113259026218352 |
+| 2026-12-05 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18033816320861139 |
+| 2026-12-05 | story foto | foto-34 (carne assada, assados pra levar + encomenda) | stories/2026-12-05-0900-assados-sabado-leva-pra-casa.jpg | 18084844553448376 |
