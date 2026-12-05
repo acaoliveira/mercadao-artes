@@ -93,3 +93,4 @@
 | 2026-12-05 | story foto | foto-34 (carne assada, assados pra levar + encomenda) | stories/2026-12-05-0900-assados-sabado-leva-pra-casa.jpg | 18084844553448376 |
 | 2026-12-05 | feed imagem 🎄 campanha Natal (fixar no perfil) | base/campanhas/natal-2026/cardapio-natal-feed.jpg (arte oficial) | base/campanhas/natal-2026/cardapio-natal-feed.jpg | 18021405881745411 |
 | 2026-12-05 | story vídeo (sem som) | video-53 (espetinhos brasa, 4–16 s) | stories/2026-12-05-1115-sabado-espetinho-panceta-porcao-1130.mp4 | 18075793361784756 |
+| 2026-12-05 | story foto | foto-03 (espetinhos, sábado até 19h30) | stories/2026-12-05-1630-sabado-ate-1930-espetinho-panceta.jpg | 17875645842646201 |
