@@ -96,3 +96,4 @@
 | 2026-12-05 | story foto | foto-03 (espetinhos, sábado até 19h30) | stories/2026-12-05-1630-sabado-ate-1930-espetinho-panceta.jpg | 17875645842646201 |
 | 2026-12-06 | story vídeo (sem som) 🎄 campanha Natal | video-23 (maionese potes, 0–12 s) — maionese/farofa/lasanha com preços oficiais | stories/2026-12-06-0845-natal-maionese-farofa-ceia.mp4 | 18031261082921260 |
 | 2026-12-06 | story vídeo (sem som) | video-43 (frangos dourando forno, 0–12 s) | stories/2026-12-06-0845-assados-domingo-garanta-frango.mp4 | 17966515335253276 |
+| 2026-12-06 | story foto | foto-17 (espetinho) | stories/2026-12-06-1030-almoco-pronto-espetinho.jpg | 18381639199209476 |
