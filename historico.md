@@ -101,3 +101,4 @@
 | 2026-12-07 | feed carrossel (4) | banco: Pexels 13004116, 31224919, 13848343, 40646907 (picanha) | feed/2026-12-07-picanha-banco-1..4.jpg | 18081613598772929 |
 | 2026-12-07 | story vídeo (sem som) 🎄 campanha Natal | video-42 (peças temperadas no forno, 4,8–11,8 s) — pernil c/ e s/ couro, lombo c/ abacaxi, pernil de leitão com preços oficiais | stories/2026-12-07-1130-natal-pernil-com-ou-sem-couro.mp4 | 18133264411875974 |
 | 2026-12-07 | story foto | foto-76 (dica brasa no ponto / acender carvão) | stories/2026-12-07-1130-dica-brasa-no-ponto.jpg | 18043006619895201 |
+| 2026-12-07 | story foto | foto-19 (espetinhos, a partir das 17h) | stories/2026-12-07-1630-espetinho-17h.jpg | 18171368245469020 |
