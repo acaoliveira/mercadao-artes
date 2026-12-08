@@ -103,3 +103,5 @@
 | 2026-12-07 | story foto | foto-76 (dica brasa no ponto / acender carvão) | stories/2026-12-07-1130-dica-brasa-no-ponto.jpg | 18043006619895201 |
 | 2026-12-07 | story foto | foto-19 (espetinhos, a partir das 17h) | stories/2026-12-07-1630-espetinho-17h.jpg | 18171368245469020 |
 | 2026-12-07 | story vídeo (sem som) | video-03 (espetinhos brasa, 7 s) | stories/2026-12-07-1930-espetinho-segunda-noite.mp4 | 18658177141020226 |
+| 2026-12-08 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18149098459606917 |
+| 2026-12-08 | story foto | foto-38 (dica capa de gordura) | stories/2026-12-08-1130-dica-capa-de-gordura.jpg | 18130750507929619 |
