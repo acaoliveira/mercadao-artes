@@ -106,3 +106,4 @@
 | 2026-12-08 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18149098459606917 |
 | 2026-12-08 | story foto | foto-38 (dica capa de gordura) | stories/2026-12-08-1130-dica-capa-de-gordura.jpg | 18130750507929619 |
 | 2026-12-08 | story vídeo (sem som) | video-30 (espetinhos brasa, 9–21 s, sem marca d'água) | stories/2026-12-08-1630-espetinho-17h.mp4 | 17875469850647532 |
+| 2026-12-08 | story foto | foto-37 (espetinhos tábua, sem garrafa) | stories/2026-12-08-1930-espetinho-terca-noite.jpg | 18148670113612386 |
