@@ -107,3 +107,6 @@
 | 2026-12-08 | story foto | foto-38 (dica capa de gordura) | stories/2026-12-08-1130-dica-capa-de-gordura.jpg | 18130750507929619 |
 | 2026-12-08 | story vídeo (sem som) | video-30 (espetinhos brasa, 9–21 s, sem marca d'água) | stories/2026-12-08-1630-espetinho-17h.mp4 | 17875469850647532 |
 | 2026-12-08 | story foto | foto-37 (espetinhos tábua, sem garrafa) | stories/2026-12-08-1930-espetinho-terca-noite.jpg | 18148670113612386 |
+| 2026-12-09 | story foto 🎄 campanha Natal | banco: Pexels 6184491 (ambientação mesa de Natal) — enquete ave natalina x chester x peru, preços oficiais | stories/2026-12-09-1130-natal-enquete-chester-peru-ave.jpg | 18122786534584054 |
+| 2026-12-09 | story vídeo (sem som) | video-46 (frango temperado, 2–15 s) — bastidor | stories/2026-12-09-1130-bastidor-frango-temperado.mp4 | 18109032674020500 |
+| 2026-12-09 | feed carrossel (5) | banco: Pexels 3338541, 769289, 3535383 + foto-35 + arte da marca (faca contra a fibra) | feed/2026-12-09-faca-contra-fibra-1..5.jpg | 17923471158530905 |
