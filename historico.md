@@ -111,3 +111,4 @@
 | 2026-12-09 | story vídeo (sem som) | video-46 (frango temperado, 2–15 s) — bastidor | stories/2026-12-09-1130-bastidor-frango-temperado.mp4 | 18109032674020500 |
 | 2026-12-09 | feed carrossel (5) | banco: Pexels 3338541, 769289, 3535383 + foto-35 + arte da marca (faca contra a fibra) | feed/2026-12-09-faca-contra-fibra-1..5.jpg | 17923471158530905 |
 | 2026-12-09 | story vídeo (sem som) | video-01 (churrasqueira, 12–23 s) | stories/2026-12-09-1630-espetinho-17h.mp4 | 17917476474591045 |
+| 2026-12-09 | story foto | foto-39 (espetinho, quarta à noite) | stories/2026-12-09-1930-espetinho-quarta-noite.jpg | 18036024695887555 |
