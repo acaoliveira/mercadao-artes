@@ -114,3 +114,4 @@
 | 2026-12-09 | story foto | foto-39 (espetinho, quarta à noite) | stories/2026-12-09-1930-espetinho-quarta-noite.jpg | 18036024695887555 |
 | 2026-12-10 | story vídeo (sem som) 🎄 campanha Natal | video-41 (carnes assando no forno, 0–4,5 s) — costela/cupim/maminha bovinos com preços oficiais | stories/2026-12-10-1130-natal-carne-de-boi-na-ceia.mp4 | 18060364217815076 |
 | 2026-12-10 | story foto | foto-13 (carne assada; encomenda assados de sábado, frango e maionese) | stories/2026-12-10-1130-encomenda-assados-sabado.jpg | 18032336723699380 |
+| 2026-12-10 | story foto | foto-30 (espetinhos; espetinho + panceta a partir das 17h) | stories/2026-12-10-1630-espetinho-panceta-17h.jpg | 18100139003671564 |
