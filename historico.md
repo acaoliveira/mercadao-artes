@@ -112,3 +112,5 @@
 | 2026-12-09 | feed carrossel (5) | banco: Pexels 3338541, 769289, 3535383 + foto-35 + arte da marca (faca contra a fibra) | feed/2026-12-09-faca-contra-fibra-1..5.jpg | 17923471158530905 |
 | 2026-12-09 | story vídeo (sem som) | video-01 (churrasqueira, 12–23 s) | stories/2026-12-09-1630-espetinho-17h.mp4 | 17917476474591045 |
 | 2026-12-09 | story foto | foto-39 (espetinho, quarta à noite) | stories/2026-12-09-1930-espetinho-quarta-noite.jpg | 18036024695887555 |
+| 2026-12-10 | story vídeo (sem som) 🎄 campanha Natal | video-41 (carnes assando no forno, 0–4,5 s) — costela/cupim/maminha bovinos com preços oficiais | stories/2026-12-10-1130-natal-carne-de-boi-na-ceia.mp4 | 18060364217815076 |
+| 2026-12-10 | story foto | foto-13 (carne assada; encomenda assados de sábado, frango e maionese) | stories/2026-12-10-1130-encomenda-assados-sabado.jpg | 18032336723699380 |
