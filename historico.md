@@ -115,3 +115,5 @@
 | 2026-12-10 | story vídeo (sem som) 🎄 campanha Natal | video-41 (carnes assando no forno, 0–4,5 s) — costela/cupim/maminha bovinos com preços oficiais | stories/2026-12-10-1130-natal-carne-de-boi-na-ceia.mp4 | 18060364217815076 |
 | 2026-12-10 | story foto | foto-13 (carne assada; encomenda assados de sábado, frango e maionese) | stories/2026-12-10-1130-encomenda-assados-sabado.jpg | 18032336723699380 |
 | 2026-12-10 | story foto | foto-30 (espetinhos; espetinho + panceta a partir das 17h) | stories/2026-12-10-1630-espetinho-panceta-17h.jpg | 18100139003671564 |
+| 2026-12-10 | reels (25 s, sem som) — collab Austral (publicado 19h30, agendamento atrasou) | video-44, video-55 + foto-08 (Angelica Zapata Malbec) | reels/2026-12-10-fds-carne-gorda-e-tinto-austral.mp4 | 18083797739392769 |
+| 2026-12-10 | story vídeo (com som, pedido da dona) | video-28 (salão cheio, 0–10 s) | stories/2026-12-10-1930-quinta-happy-hour-casa-cheia.mp4 | 17955117216057122 |
