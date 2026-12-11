@@ -117,3 +117,5 @@
 | 2026-12-10 | story foto | foto-30 (espetinhos; espetinho + panceta a partir das 17h) | stories/2026-12-10-1630-espetinho-panceta-17h.jpg | 18100139003671564 |
 | 2026-12-10 | reels (25 s, sem som) — collab Austral (publicado 19h30, agendamento atrasou) | video-44, video-55 + foto-08 (Angelica Zapata Malbec) | reels/2026-12-10-fds-carne-gorda-e-tinto-austral.mp4 | 18083797739392769 |
 | 2026-12-10 | story vídeo (com som, pedido da dona) | video-28 (salão cheio, 0–10 s) | stories/2026-12-10-1930-quinta-happy-hour-casa-cheia.mp4 | 17955117216057122 |
+| 2026-12-11 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18106664051056620 |
+| 2026-12-11 | story vídeo (sem som) | video-45 EDITADO (frango assado + cartela encomende, 14 s–fim) — encomenda frango/maionese de sábado | stories/2026-12-11-1130-encomenda-frango-maionese-sabado.mp4 | 17922052392516024 |
