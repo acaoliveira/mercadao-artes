@@ -119,3 +119,4 @@
 | 2026-12-10 | story vídeo (com som, pedido da dona) | video-28 (salão cheio, 0–10 s) | stories/2026-12-10-1930-quinta-happy-hour-casa-cheia.mp4 | 17955117216057122 |
 | 2026-12-11 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18106664051056620 |
 | 2026-12-11 | story vídeo (sem som) | video-45 EDITADO (frango assado + cartela encomende, 14 s–fim) — encomenda frango/maionese de sábado | stories/2026-12-11-1130-encomenda-frango-maionese-sabado.mp4 | 17922052392516024 |
+| 2026-12-11 | story vídeo (sem som) | video-54 (0–5 s, panceta) + video-04 (0–7 s, espetinhos brasa) | stories/2026-12-11-1630-sextou-espetinho-panceta-17h.mp4 | 17954950089353610 |
