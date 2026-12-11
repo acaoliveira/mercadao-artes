@@ -95,3 +95,10 @@ ATENÇÃO (27/11, dona): o Mercadão NÃO vende "tábua de espetinho". As fotos 
 |---|---|---|
 | foto-76 | Bifes grossos com capa de gordura na grelha, brasa viva e fumaça (1449x2576, ótima qualidade) | feed/story apetite, ponto da carne, "na brasa", capa de carrossel |
 | video-54-panceta-pururuca-espeto-rua | 13 s, 1080x1920. Panceta pururuca no espeto em close; ao fundo rua/calçada com carros (fundo bagunçado — usar close/recortes, evitar no feed) | story happy hour panceta (qui/sex/sáb), abertura de reels |
+
+## Adicionados em 10/12/2026 (dona)
+
+| Arquivo | Conteúdo | Uso |
+|---|---|---|
+| foto-77 | Deck no fim de tarde: mesa branca vazia em primeiro plano, mesas ocupadas sob o toldo com varal de luzinhas acesas ao fundo (960x1280, vertical). Rostos de clientes nítidos à esquerda | story happy hour / "tem mesa te esperando" — evitar em anúncio pago sem recorte |
+| foto-78 | Fachada com letreiro MERCADÃO DE CARNES legível, deck lotado, parede vermelha com máquinas de bala, céu azul e árvores (1280x960, horizontal) | **melhor foto institucional**: "onde nos achar", localização, capa de destaque "A Loja". Para feed, recortar 1:1 centrando letreiro + deck; para story, fundo #121212 + card do endereço |
