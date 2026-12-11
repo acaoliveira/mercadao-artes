@@ -120,3 +120,4 @@
 | 2026-12-11 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18106664051056620 |
 | 2026-12-11 | story vídeo (sem som) | video-45 EDITADO (frango assado + cartela encomende, 14 s–fim) — encomenda frango/maionese de sábado | stories/2026-12-11-1130-encomenda-frango-maionese-sabado.mp4 | 17922052392516024 |
 | 2026-12-11 | story vídeo (sem som) | video-54 (0–5 s, panceta) + video-04 (0–7 s, espetinhos brasa) | stories/2026-12-11-1630-sextou-espetinho-panceta-17h.mp4 | 17954950089353610 |
+| 2026-12-11 | feed carrossel (4) | foto-78 (fachada), foto-36 (espetinhos), foto-77 (deck) + arte da marca | feed/2026-12-11-sextou-deck-1..4.jpg | 17998291542112377 |
