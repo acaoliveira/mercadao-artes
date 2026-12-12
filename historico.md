@@ -125,3 +125,4 @@
 | 2026-12-12 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — leitão R$ 99,90/kg + carneiro R$ 129,00/kg, preços oficiais | stories/2026-12-12-0900-natal-leitao-carneiro-ceia.jpg | 18176802619476005 |
 | 2026-12-12 | story vídeo (sem som) | video-06 (carne assada fatiando, 0–12 s) — assados pra levar + encomenda frango/maionese | stories/2026-12-12-0900-assados-sabado-encomende.mp4 | 18148121518610848 |
 | 2026-12-12 | story foto | foto-27 (espetinhos brasa; a partir das 11h30 espetinho, panceta e porção) | stories/2026-12-12-1115-sabado-espetinho-panceta-porcao-1130.jpg | 18081232838442568 |
+| 2026-12-12 | story vídeo (sem som) | video-18 (panceta fatiando, 4–16 s) — sábado aberto até 19h30 | stories/2026-12-12-1630-sabado-ate-1930-panceta.mp4 | 18119078471031226 |
