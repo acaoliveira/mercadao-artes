@@ -122,3 +122,5 @@
 | 2026-12-11 | story vídeo (sem som) | video-54 (0–5 s, panceta) + video-04 (0–7 s, espetinhos brasa) | stories/2026-12-11-1630-sextou-espetinho-panceta-17h.mp4 | 17954950089353610 |
 | 2026-12-11 | feed carrossel (4) | foto-78 (fachada), foto-36 (espetinhos), foto-77 (deck) + arte da marca | feed/2026-12-11-sextou-deck-1..4.jpg | 17998291542112377 |
 | 2026-12-11 | story vídeo (sem som) | video-33 (12–19 s, deck noite/casa cheia/churrasqueira) | stories/2026-12-11-1930-sexta-noite-happy-hour.mp4 | 18090815231706256 |
+| 2026-12-12 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — leitão R$ 99,90/kg + carneiro R$ 129,00/kg, preços oficiais | stories/2026-12-12-0900-natal-leitao-carneiro-ceia.jpg | 18176802619476005 |
+| 2026-12-12 | story vídeo (sem som) | video-06 (carne assada fatiando, 0–12 s) — assados pra levar + encomenda frango/maionese | stories/2026-12-12-0900-assados-sabado-encomende.mp4 | 18148121518610848 |
