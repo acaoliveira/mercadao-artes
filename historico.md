@@ -126,3 +126,5 @@
 | 2026-12-12 | story vídeo (sem som) | video-06 (carne assada fatiando, 0–12 s) — assados pra levar + encomenda frango/maionese | stories/2026-12-12-0900-assados-sabado-encomende.mp4 | 18148121518610848 |
 | 2026-12-12 | story foto | foto-27 (espetinhos brasa; a partir das 11h30 espetinho, panceta e porção) | stories/2026-12-12-1115-sabado-espetinho-panceta-porcao-1130.jpg | 18081232838442568 |
 | 2026-12-12 | story vídeo (sem som) | video-18 (panceta fatiando, 4–16 s) — sábado aberto até 19h30 | stories/2026-12-12-1630-sabado-ate-1930-panceta.mp4 | 18119078471031226 |
+| 2026-12-13 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18141876406641890 |
+| 2026-12-13 | story vídeo (sem som) | video-02 (gratinado saindo do forno, 0–9 s) — almoço pronto pra levar + encomenda frango/maionese | stories/2026-12-13-0845-almoco-pronto-domingo-encomende.mp4 | 18137880049665991 |
