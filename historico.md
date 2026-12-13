@@ -128,3 +128,4 @@
 | 2026-12-12 | story vídeo (sem som) | video-18 (panceta fatiando, 4–16 s) — sábado aberto até 19h30 | stories/2026-12-12-1630-sabado-ate-1930-panceta.mp4 | 18119078471031226 |
 | 2026-12-13 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18141876406641890 |
 | 2026-12-13 | story vídeo (sem som) | video-02 (gratinado saindo do forno, 0–9 s) — almoço pronto pra levar + encomenda frango/maionese | stories/2026-12-13-0845-almoco-pronto-domingo-encomende.mp4 | 18137880049665991 |
+| 2026-12-13 | story foto | foto-03 (espetinhos carne e frango; espetinho no almoço, aberto até 13h30) | stories/2026-12-13-1030-espetinho-almoco-domingo.jpg | 18124537489999413 |
