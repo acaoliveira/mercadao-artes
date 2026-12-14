@@ -132,3 +132,4 @@
 | 2026-12-14 | story foto 🎄 campanha Natal | banco: Unsplash photo-1576919228236 (ambientação pinheiro) — faltam 9 dias / como reservar, sem preço | stories/2026-12-14-1130-natal-faltam-9-dias-como-reservar.jpg | 18114913814187443 |
 | 2026-12-14 | story foto | foto-31 (dica sal grosso, parrilla ou fino) | stories/2026-12-14-1130-dica-sal-grosso-parrilla-fino.jpg | 18125774098821467 |
 | 2026-12-14 | feed carrossel (5) 🎄 campanha Natal | banco: Unsplash photo-1543589077 (capa) + cardápio oficial + foto-05 + foto-21 (acompanhamentos, preços oficiais) + arte da marca | feed/2026-12-14-natal-faltam-9-dias-1..5.jpg | 18132013624868446 |
+| 2026-12-14 | story vídeo (sem som) | video-53 (espetinhos brasa, 0–12 s) | stories/2026-12-14-1630-espetinho-17h.mp4 | 18441588910147930 |
