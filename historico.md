@@ -129,3 +129,6 @@
 | 2026-12-13 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 18141876406641890 |
 | 2026-12-13 | story vídeo (sem som) | video-02 (gratinado saindo do forno, 0–9 s) — almoço pronto pra levar + encomenda frango/maionese | stories/2026-12-13-0845-almoco-pronto-domingo-encomende.mp4 | 18137880049665991 |
 | 2026-12-13 | story foto | foto-03 (espetinhos carne e frango; espetinho no almoço, aberto até 13h30) | stories/2026-12-13-1030-espetinho-almoco-domingo.jpg | 18124537489999413 |
+| 2026-12-14 | story foto 🎄 campanha Natal | banco: Unsplash photo-1576919228236 (ambientação pinheiro) — faltam 9 dias / como reservar, sem preço | stories/2026-12-14-1130-natal-faltam-9-dias-como-reservar.jpg | 18114913814187443 |
+| 2026-12-14 | story foto | foto-31 (dica sal grosso, parrilla ou fino) | stories/2026-12-14-1130-dica-sal-grosso-parrilla-fino.jpg | 18125774098821467 |
+| 2026-12-14 | feed carrossel (5) 🎄 campanha Natal | banco: Unsplash photo-1543589077 (capa) + cardápio oficial + foto-05 + foto-21 (acompanhamentos, preços oficiais) + arte da marca | feed/2026-12-14-natal-faltam-9-dias-1..5.jpg | 18132013624868446 |
