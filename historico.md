@@ -134,3 +134,5 @@
 | 2026-12-14 | feed carrossel (5) 🎄 campanha Natal | banco: Unsplash photo-1543589077 (capa) + cardápio oficial + foto-05 + foto-21 (acompanhamentos, preços oficiais) + arte da marca | feed/2026-12-14-natal-faltam-9-dias-1..5.jpg | 18132013624868446 |
 | 2026-12-14 | story vídeo (sem som) | video-53 (espetinhos brasa, 0–12 s) | stories/2026-12-14-1630-espetinho-17h.mp4 | 18441588910147930 |
 | 2026-12-14 | story foto | foto-12 (espetinhos, segunda à noite) | stories/2026-12-14-1930-espetinho-segunda-noite.jpg | 17896487577653470 |
+| 2026-12-15 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 17971942185230730 |
+| 2026-12-15 | story vídeo (sem som) | video-05 (carne assada farofa agrião) — dica deixa a carne descansar | stories/2026-12-15-1130-dica-deixa-a-carne-descansar.mp4 | 18065109146549344 |
