@@ -137,3 +137,4 @@
 | 2026-12-15 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 17971942185230730 |
 | 2026-12-15 | story vídeo (sem som) | video-05 (carne assada farofa agrião) — dica deixa a carne descansar | stories/2026-12-15-1130-dica-deixa-a-carne-descansar.mp4 | 18065109146549344 |
 | 2026-12-15 | story vídeo (sem som) | video-03 (espetinhos brasa, 7 s) — espetinho a partir das 17h | stories/2026-12-15-1630-espetinho-17h.mp4 | 17968348452236444 |
+| 2026-12-15 | story foto | foto-17 (espetinho, terça à noite) | stories/2026-12-15-1930-espetinho-terca-noite.jpg | 18156127381555450 |
