@@ -143,3 +143,4 @@
 | 2026-12-16 | reels (27 s, sem som) 🎄 campanha Natal | video-42, video-29, video-19, video-07 + cardapio-natal-story.jpg no final | reels/2026-12-16-natal-ceia-sai-do-forno.mp4 | 18134023298486176 |
 | 2026-12-16 | story vídeo (sem som) | video-30 (espetinhos brasa, 1,5–13 s, sem marca d'água) — espetinho a partir das 17h | stories/2026-12-16-1630-espetinho-17h.mp4 | 17994970875095389 |
 | 2026-12-16 | story foto (aviso) | foto-27 desfocada no fundo — "hoje fecha às 20h30", confraternização da família Mercadão (pedido da dona) | stories/2026-12-16-1745-aviso-fecha-2030.jpg | 17942694312420508 |
+| 2026-12-16 | story foto | foto-37 (espetinho, "hoje até 20h30"; publicado 18h a pedido da dona) | stories/2026-12-16-1930-espetinho-quarta-noite.jpg | 18116069147264139 |
