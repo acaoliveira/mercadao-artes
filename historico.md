@@ -138,3 +138,6 @@
 | 2026-12-15 | story vídeo (sem som) | video-05 (carne assada farofa agrião) — dica deixa a carne descansar | stories/2026-12-15-1130-dica-deixa-a-carne-descansar.mp4 | 18065109146549344 |
 | 2026-12-15 | story vídeo (sem som) | video-03 (espetinhos brasa, 7 s) — espetinho a partir das 17h | stories/2026-12-15-1630-espetinho-17h.mp4 | 17968348452236444 |
 | 2026-12-15 | story foto | foto-17 (espetinho, terça à noite) | stories/2026-12-15-1930-espetinho-terca-noite.jpg | 18156127381555450 |
+| 2026-12-16 | story foto 🎄 campanha Natal | foto-41 (lasanha gratinada) — acompanhamentos da ceia: lasanha, maionese, farofa com preços oficiais | stories/2026-12-16-1130-natal-acompanhamentos-ceia.jpg | 18135959749700409 |
+| 2026-12-16 | story foto | foto-16 (dica tira a carne da geladeira antes) | stories/2026-12-16-1130-dica-tira-da-geladeira-antes.jpg | 18134832919832546 |
+| 2026-12-16 | reels (27 s, sem som) 🎄 campanha Natal | video-42, video-29, video-19, video-07 + cardapio-natal-story.jpg no final | reels/2026-12-16-natal-ceia-sai-do-forno.mp4 | 18134023298486176 |
