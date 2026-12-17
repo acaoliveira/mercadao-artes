@@ -146,3 +146,4 @@
 | 2026-12-16 | story foto | foto-37 (espetinho, "hoje até 20h30"; publicado 18h a pedido da dona) | stories/2026-12-16-1930-espetinho-quarta-noite.jpg | 18116069147264139 |
 | 2026-12-17 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial, cardápio completo) | base/campanhas/natal-2026/cardapio-natal-story.jpg | 17906745051681325 |
 | 2026-12-17 | story vídeo (sem som) | video-43 (0–6 s) + video-23 (1–7 s) — encomenda frango/maionese de sábado | stories/2026-12-17-1130-encomenda-frango-maionese-sabado.mp4 | 17959728249336104 |
+| 2026-12-17 | story foto | foto-19 (espetinhos; quinta happy hour, espetinho e panceta a partir das 17h) | stories/2026-12-17-1630-quinta-espetinho-panceta-17h.jpg | 17879547363594782 |
