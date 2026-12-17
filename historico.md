@@ -148,3 +148,4 @@
 | 2026-12-17 | story vídeo (sem som) | video-43 (0–6 s) + video-23 (1–7 s) — encomenda frango/maionese de sábado | stories/2026-12-17-1130-encomenda-frango-maionese-sabado.mp4 | 17959728249336104 |
 | 2026-12-17 | story foto | foto-19 (espetinhos; quinta happy hour, espetinho e panceta a partir das 17h) | stories/2026-12-17-1630-quinta-espetinho-panceta-17h.jpg | 17879547363594782 |
 | 2026-12-17 | reels (24 s, sem som) — collab Austral | video-01, video-20, video-08 + foto-33 (Angelica Zapata) | reels/2026-12-17-guia-fds-churrasco-tinto-austral.mp4 | 18201149404392136 |
+| 2026-12-17 | story vídeo (com som, pedido da dona) | video-27 (2–14 s, casa cheia noite, @makinadaoficial) | stories/2026-12-17-1930-quinta-happy-hour-casa-cheia.mp4 | 17939213271142000 |
