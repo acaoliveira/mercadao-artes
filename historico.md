@@ -151,3 +151,5 @@
 | 2026-12-17 | story vídeo (com som, pedido da dona) | video-27 (2–14 s, casa cheia noite, @makinadaoficial) | stories/2026-12-17-1930-quinta-happy-hour-casa-cheia.mp4 | 17939213271142000 |
 | 2026-12-18 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — faltam 5 dias, enquete chester x peru x ave natalina, preços oficiais | stories/2026-12-18-1130-natal-faltam-5-chester-peru-ave.jpg | 18146046025624071 |
 | 2026-12-18 | story vídeo (sem som) | video-41 (12–24 s, frangos assando) — encomenda frango/maionese de sábado | stories/2026-12-18-1130-encomenda-frango-maionese-sabado.mp4 | 18044597408648280 |
+| 2026-12-18 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — contagem faltam 5 dias, pernil c/ ou s/ couro + lombo c/ abacaxi, preços oficiais | stories/2026-12-18-1630-natal-faltam-5-pernil-com-sem-couro.jpg | 18111143692984840 |
+| 2026-12-18 | story vídeo (sem som) | video-22 (0–6 s, panceta fatiando) + video-04 (2–10 s, espetinhos brasa) — sextou, espetinho e panceta a partir das 17h | stories/2026-12-18-1630-sextou-espetinho-panceta-17h.mp4 | 18127089247944041 |
