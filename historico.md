@@ -154,3 +154,4 @@
 | 2026-12-18 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — contagem faltam 5 dias, pernil c/ ou s/ couro + lombo c/ abacaxi, preços oficiais | stories/2026-12-18-1630-natal-faltam-5-pernil-com-sem-couro.jpg | 18111143692984840 |
 | 2026-12-18 | story vídeo (sem som) | video-22 (0–6 s, panceta fatiando) + video-04 (2–10 s, espetinhos brasa) — sextou, espetinho e panceta a partir das 17h | stories/2026-12-18-1630-sextou-espetinho-panceta-17h.mp4 | 18127089247944041 |
 | 2026-12-18 | feed carrossel (3) | foto-30 (espetinhos) + frame video-54 (panceta pururuca) + arte da marca — sextou, espetinho e panceta a partir das 17h | feed/2026-12-18-sextou-espetinho-panceta-1..3.jpg | 17974500674965450 |
+| 2026-12-18 | story vídeo (com som, pedido da dona) | video-28 (0–11 s, salão cheio) — sexta à noite é aqui, espetinho e panceta | stories/2026-12-18-1930-sexta-noite-casa-cheia.mp4 | 18138426652685952 |
