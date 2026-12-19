@@ -157,3 +157,4 @@
 | 2026-12-18 | story vídeo (com som, pedido da dona) | video-28 (0–11 s, salão cheio) — sexta à noite é aqui, espetinho e panceta | stories/2026-12-18-1930-sexta-noite-casa-cheia.mp4 | 18138426652685952 |
 | 2026-12-19 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 4 dias para reservar" | stories/2026-12-19-0900-natal-faltam-4-cardapio.jpg | 18021601187993493 |
 | 2026-12-19 | story vídeo (sem som) | video-55 (carne fatiando, 14–21 s) + video-38 SEM-PRECO (maioneses na vitrine, 4–11 s) — assados pra levar + encomenda frango/maionese | stories/2026-12-19-0900-assados-sabado-encomende.mp4 | 18422780725080835 |
+| 2026-12-19 | story foto | foto-36 (espetinhos brasa; a partir das 11h30 espetinho, panceta e porção de carne assada) | stories/2026-12-19-1115-sabado-espetinho-panceta-porcao-1130.jpg | 18670593778005081 |
