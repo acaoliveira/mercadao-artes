@@ -155,3 +155,5 @@
 | 2026-12-18 | story vídeo (sem som) | video-22 (0–6 s, panceta fatiando) + video-04 (2–10 s, espetinhos brasa) — sextou, espetinho e panceta a partir das 17h | stories/2026-12-18-1630-sextou-espetinho-panceta-17h.mp4 | 18127089247944041 |
 | 2026-12-18 | feed carrossel (3) | foto-30 (espetinhos) + frame video-54 (panceta pururuca) + arte da marca — sextou, espetinho e panceta a partir das 17h | feed/2026-12-18-sextou-espetinho-panceta-1..3.jpg | 17974500674965450 |
 | 2026-12-18 | story vídeo (com som, pedido da dona) | video-28 (0–11 s, salão cheio) — sexta à noite é aqui, espetinho e panceta | stories/2026-12-18-1930-sexta-noite-casa-cheia.mp4 | 18138426652685952 |
+| 2026-12-19 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 4 dias para reservar" | stories/2026-12-19-0900-natal-faltam-4-cardapio.jpg | 18021601187993493 |
+| 2026-12-19 | story vídeo (sem som) | video-55 (carne fatiando, 14–21 s) + video-38 SEM-PRECO (maioneses na vitrine, 4–11 s) — assados pra levar + encomenda frango/maionese | stories/2026-12-19-0900-assados-sabado-encomende.mp4 | 18422780725080835 |
