@@ -158,3 +158,5 @@
 | 2026-12-19 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 4 dias para reservar" | stories/2026-12-19-0900-natal-faltam-4-cardapio.jpg | 18021601187993493 |
 | 2026-12-19 | story vídeo (sem som) | video-55 (carne fatiando, 14–21 s) + video-38 SEM-PRECO (maioneses na vitrine, 4–11 s) — assados pra levar + encomenda frango/maionese | stories/2026-12-19-0900-assados-sabado-encomende.mp4 | 18422780725080835 |
 | 2026-12-19 | story foto | foto-36 (espetinhos brasa; a partir das 11h30 espetinho, panceta e porção de carne assada) | stories/2026-12-19-1115-sabado-espetinho-panceta-porcao-1130.jpg | 18670593778005081 |
+| 2026-12-19 | story foto 🎄 campanha Natal | foto-34 (carne assada) — faltam 4 dias, carne de boi na ceia: costela/cupim/maminha com preços oficiais | stories/2026-12-19-1630-natal-faltam-4-carne-de-boi.jpg | 17918463420285474 |
+| 2026-12-19 | story foto | foto-77 (deck fim de tarde) — tem mesa te esperando, aberto até 19h30 | stories/2026-12-19-1630-sabado-mesa-te-esperando-ate-1930.jpg | 18159018949547380 |
