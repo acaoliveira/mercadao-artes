@@ -163,3 +163,5 @@
 | 2026-12-20 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — faltam 3 dias, leitão R$ 99,90/kg + costela/lombo/copa lombo de porco R$ 89,90/kg, preços oficiais | stories/2026-12-20-0845-natal-faltam-3-leitao-porco.jpg | 18407206372202168 |
 | 2026-12-20 | story vídeo (sem som) | video-44 (assados espeto giratório, 12–20 s) — domingo de assado + garanta frango/maionese | stories/2026-12-20-0845-assados-domingo-garanta-frango.mp4 | 18136816273892477 |
 | 2026-12-20 | story foto | foto-39 (espetinho; domingo no almoço, na brasa até 13h30) | stories/2026-12-20-1030-espetinho-almoco-domingo.jpg | 18003203040066665 |
+| 2026-12-20 | story foto | foto-38 (carne assada; último chamado, aberto até 13h30) | stories/2026-12-20-1200-ainda-da-tempo-1330.jpg | 18114503075242754 |
+| 2026-12-20 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 3 dias para reservar" | stories/2026-12-20-1200-natal-faltam-3-cardapio.jpg | 18143294215652140 |
