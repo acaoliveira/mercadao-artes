@@ -162,3 +162,4 @@
 | 2026-12-19 | story foto | foto-77 (deck fim de tarde) — tem mesa te esperando, aberto até 19h30 | stories/2026-12-19-1630-sabado-mesa-te-esperando-ate-1930.jpg | 18159018949547380 |
 | 2026-12-20 | story foto 🎄 campanha Natal | arte da marca (tipográfica, sem foto) — faltam 3 dias, leitão R$ 99,90/kg + costela/lombo/copa lombo de porco R$ 89,90/kg, preços oficiais | stories/2026-12-20-0845-natal-faltam-3-leitao-porco.jpg | 18407206372202168 |
 | 2026-12-20 | story vídeo (sem som) | video-44 (assados espeto giratório, 12–20 s) — domingo de assado + garanta frango/maionese | stories/2026-12-20-0845-assados-domingo-garanta-frango.mp4 | 18136816273892477 |
+| 2026-12-20 | story foto | foto-39 (espetinho; domingo no almoço, na brasa até 13h30) | stories/2026-12-20-1030-espetinho-almoco-domingo.jpg | 18003203040066665 |
