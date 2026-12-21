@@ -165,3 +165,6 @@
 | 2026-12-20 | story foto | foto-39 (espetinho; domingo no almoço, na brasa até 13h30) | stories/2026-12-20-1030-espetinho-almoco-domingo.jpg | 18003203040066665 |
 | 2026-12-20 | story foto | foto-38 (carne assada; último chamado, aberto até 13h30) | stories/2026-12-20-1200-ainda-da-tempo-1330.jpg | 18114503075242754 |
 | 2026-12-20 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 3 dias para reservar" | stories/2026-12-20-1200-natal-faltam-3-cardapio.jpg | 18143294215652140 |
+| 2026-12-21 | story vídeo (sem som) 🎄 campanha Natal | video-06 (carne assada fatiando, 0–12 s) — faltam 2 dias, a gente assa: maminha/costela bovina/maionese/farofa/lasanha com preços oficiais | stories/2026-12-21-1130-natal-faltam-2-ceia-pronta.mp4 | 18166987798561811 |
+| 2026-12-21 | story foto | foto-40 (carne assada; dica sobrou assado, reaquece sem ressecar) | stories/2026-12-21-1130-dica-reaquecer-assado.jpg | 18039959192855597 |
+| 2026-12-21 | feed carrossel (4) | banco: Pexels 3535383 (capa e slide 2) + arte da marca + foto-78 (fachada) — corte da semana fraldinha | feed/2026-12-21-fraldinha-1..4.jpg | 18112687369957218 |
