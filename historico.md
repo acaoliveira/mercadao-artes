@@ -168,3 +168,5 @@
 | 2026-12-21 | story vídeo (sem som) 🎄 campanha Natal | video-06 (carne assada fatiando, 0–12 s) — faltam 2 dias, a gente assa: maminha/costela bovina/maionese/farofa/lasanha com preços oficiais | stories/2026-12-21-1130-natal-faltam-2-ceia-pronta.mp4 | 18166987798561811 |
 | 2026-12-21 | story foto | foto-40 (carne assada; dica sobrou assado, reaquece sem ressecar) | stories/2026-12-21-1130-dica-reaquecer-assado.jpg | 18039959192855597 |
 | 2026-12-21 | feed carrossel (4) | banco: Pexels 3535383 (capa e slide 2) + arte da marca + foto-78 (fachada) — corte da semana fraldinha | feed/2026-12-21-fraldinha-1..4.jpg | 18112687369957218 |
+| 2026-12-21 | story foto | foto-03 (espetinhos carne e frango; espetinho na brasa a partir das 17h) | stories/2026-12-21-1630-espetinho-17h.jpg | 17895663513688318 |
+| 2026-12-21 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 2 dias para reservar" | stories/2026-12-21-1630-natal-faltam-2-cardapio.jpg | 17989140368904899 |
