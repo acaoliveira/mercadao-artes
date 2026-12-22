@@ -171,3 +171,5 @@
 | 2026-12-21 | story foto | foto-03 (espetinhos carne e frango; espetinho na brasa a partir das 17h) | stories/2026-12-21-1630-espetinho-17h.jpg | 17895663513688318 |
 | 2026-12-21 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "faltam 2 dias para reservar" | stories/2026-12-21-1630-natal-faltam-2-cardapio.jpg | 17989140368904899 |
 | 2026-12-21 | story vídeo (sem som) | video-15 SEM-PRECO (espetinhos brasa, 2,7–5,9 s em câmera lenta) — segunda à noite, a brasa tá acesa | stories/2026-12-21-1930-espetinho-segunda-noite.mp4 | 18133895728981725 |
+| 2026-12-22 | story foto 🎄 campanha Natal | foto-13 (carne assada) — falta 1 dia, amanhã último dia para reservar; carnes/aves/acompanhamentos com preços oficiais | stories/2026-12-22-1130-natal-falta-1-dia-ceia.jpg | 17962673352318156 |
+| 2026-12-22 | story foto | foto-76 (bifes na brasa; dica corte grosso = carne suculenta) | stories/2026-12-22-1130-dica-corte-grosso-suculento.jpg | 18367204438217853 |
