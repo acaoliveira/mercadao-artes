@@ -180,3 +180,6 @@
 | 2026-12-23 | story foto | foto-31 (dica ponto da carne, teste do toque) | stories/2026-12-23-1130-dica-ponto-da-carne-toque.jpg | 18201510565395381 |
 | 2026-12-23 | feed carrossel (3) | foto-35 (capa) + foto-05 (fundo e slide 3) + arte da marca — dica como fatiar o assado da ceia, sem preço | feed/2026-12-23-fatiar-assado-1..3.jpg | 18032590568930408 |
 | 2026-12-23 | story foto (aviso) | foto-17 desfocada no fundo — "hoje fechamos às 19h", véspera de Natal equipe chega de madrugada (pedido da dona) | stories/2026-12-23-1200-aviso-hoje-fecha-19h.jpg | 18110503013567663 |
+| 2026-12-23 | story vídeo (sem som) | video-30 (espetinhos brasa, 1,5–12,5 s, sem marca d'água) — espetinho na brasa a partir das 17h | stories/2026-12-23-1630-espetinho-17h.mp4 | 18349095145256596 |
+| 2026-12-23 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "É hoje! Último dia para reservar" | stories/2026-12-23-1630-natal-ultimo-dia-cardapio.jpg | 18134800445511464 |
+| 2026-12-23 | story foto (aviso, repost) | foto-17 desfocada — "hoje fechamos às 19h" (pedido da dona); story 19h30 cancelado | stories/2026-12-23-1200-aviso-hoje-fecha-19h.jpg | 18223484908359347 |
