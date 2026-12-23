@@ -179,3 +179,4 @@
 | 2026-12-23 | story vídeo (sem som) 🎄 campanha Natal | video-19 (carne recheada fatiando, 2–14 s) — É hoje, último dia para reservar a ceia | stories/2026-12-23-1130-natal-ultimo-dia-reservar.mp4 | 18115344515304451 |
 | 2026-12-23 | story foto | foto-31 (dica ponto da carne, teste do toque) | stories/2026-12-23-1130-dica-ponto-da-carne-toque.jpg | 18201510565395381 |
 | 2026-12-23 | feed carrossel (3) | foto-35 (capa) + foto-05 (fundo e slide 3) + arte da marca — dica como fatiar o assado da ceia, sem preço | feed/2026-12-23-fatiar-assado-1..3.jpg | 18032590568930408 |
+| 2026-12-23 | story foto (aviso) | foto-17 desfocada no fundo — "hoje fechamos às 19h", véspera de Natal equipe chega de madrugada (pedido da dona) | stories/2026-12-23-1200-aviso-hoje-fecha-19h.jpg | 18110503013567663 |
