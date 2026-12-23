@@ -176,3 +176,6 @@
 | 2026-12-22 | story vídeo (sem som) | video-53 (espetinhos bacon brasa, 5–14 s) — espetinho na brasa a partir das 17h | stories/2026-12-22-1630-espetinho-17h.mp4 | 18438356857148729 |
 | 2026-12-22 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "falta 1 dia, amanhã é o último dia" | stories/2026-12-22-1630-natal-falta-1-dia-cardapio.jpg | 18159692113496443 |
 | 2026-12-22 | story foto | foto-12 (espetinhos; terça à noite, a brasa tá acesa) | stories/2026-12-22-1930-espetinho-terca-noite.jpg | 18024954122959190 |
+| 2026-12-23 | story vídeo (sem som) 🎄 campanha Natal | video-19 (carne recheada fatiando, 2–14 s) — É hoje, último dia para reservar a ceia | stories/2026-12-23-1130-natal-ultimo-dia-reservar.mp4 | 18115344515304451 |
+| 2026-12-23 | story foto | foto-31 (dica ponto da carne, teste do toque) | stories/2026-12-23-1130-dica-ponto-da-carne-toque.jpg | 18201510565395381 |
+| 2026-12-23 | feed carrossel (3) | foto-35 (capa) + foto-05 (fundo e slide 3) + arte da marca — dica como fatiar o assado da ceia, sem preço | feed/2026-12-23-fatiar-assado-1..3.jpg | 18032590568930408 |
