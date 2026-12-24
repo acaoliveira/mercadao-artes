@@ -186,3 +186,4 @@
 | 2026-12-24 | story vídeo (sem som) | video-07 (carne assada farofa, 0–9,8 s) — véspera de Natal, ainda falta carne pra ceia, hoje aberto até 13h (publicado 8h40 a pedido da dona) | stories/2026-12-24-1130-vespera-carne-fresca-ceia.mp4 | 17920842375472011 |
 | 2026-12-24 | story foto — collab Austral | foto-14 (D.V. Catena) — esqueceu o vinho da ceia? tem vinho argentino na loja, @australco.br, hoje até 13h | stories/2026-12-24-1130-vinho-da-ceia-austral.jpg | 18153734179566389 |
 | 2026-12-24 | story foto (aviso) | foto-36 desfocada no fundo — "hoje não temos espetinho nem hambúrguer", véspera de Natal, aberto até 13h (pedido da dona) | stories/2026-12-24-aviso-sem-espetinho-hoje.jpg | 18182533945444706 |
+| 2026-12-24 | feed foto | banco: Unsplash photo-1482517967863 (árvore com enfeite dourado) — Feliz Natal, hoje e amanhã (25/12) abertos até 13h | feed/2026-12-24-feliz-natal.jpg | 17913258546599721 |
