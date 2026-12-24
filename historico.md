@@ -183,3 +183,5 @@
 | 2026-12-23 | story vídeo (sem som) | video-30 (espetinhos brasa, 1,5–12,5 s, sem marca d'água) — espetinho na brasa a partir das 17h | stories/2026-12-23-1630-espetinho-17h.mp4 | 18349095145256596 |
 | 2026-12-23 | story foto 🎄 campanha Natal | base/campanhas/natal-2026/cardapio-natal-story.jpg (arte oficial) + selo "É hoje! Último dia para reservar" | stories/2026-12-23-1630-natal-ultimo-dia-cardapio.jpg | 18134800445511464 |
 | 2026-12-23 | story foto (aviso, repost) | foto-17 desfocada — "hoje fechamos às 19h" (pedido da dona); story 19h30 cancelado | stories/2026-12-23-1200-aviso-hoje-fecha-19h.jpg | 18223484908359347 |
+| 2026-12-24 | story vídeo (sem som) | video-07 (carne assada farofa, 0–9,8 s) — véspera de Natal, ainda falta carne pra ceia, hoje aberto até 13h (publicado 8h40 a pedido da dona) | stories/2026-12-24-1130-vespera-carne-fresca-ceia.mp4 | 17920842375472011 |
+| 2026-12-24 | story foto — collab Austral | foto-14 (D.V. Catena) — esqueceu o vinho da ceia? tem vinho argentino na loja, @australco.br, hoje até 13h | stories/2026-12-24-1130-vinho-da-ceia-austral.jpg | 18153734179566389 |
