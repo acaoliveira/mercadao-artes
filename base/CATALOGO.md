@@ -12,6 +12,8 @@
 
 > 5. **CAMPANHA CARDÁPIO DE NATAL 2026 (dona, 04/12) — de 05/12 até 23/12.** Exceção à regra "sem preço": o cardápio de Natal PODE sair com os preços, porque é material oficial aprovado pela dona. Detalhes, preços e grade em `base/campanhas/natal-2026/CAMPANHA.md`. Fora dessa campanha, continua valendo NADA DE PREÇO.
 
+> 7. **NATAL 2026 (dona, 24/12):** 24/12 e 25/12 a casa abre só até **13h** (não 13h30). Sem espetinho em 24/12. Em 25/12 seguir a grade de feriado, mas falar "aberto até 13h" e não publicar nada depois das 12h.
+
 Material bruto para stories, feed e reels. Fotos em `base/fotos/`, vídeos em `base/videos/`.
 Ao usar um item, registre em `historico.md` (data, formato, arquivo). Não repita o mesmo
 item em menos de 7 dias.
