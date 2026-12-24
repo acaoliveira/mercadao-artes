@@ -112,3 +112,12 @@ ATENÇÃO (27/11, dona): o Mercadão NÃO vende "tábua de espetinho". As fotos 
 | Arquivo | Conteúdo | Uso |
 |---|---|---|
 | foto-79 | Pernil assado inteiro com osso, casquinha dourada, segurado com luva preta; fundo de cozinha/bancada inox (900x1600, vertical) | story apetite / assados pra levar / bastidor. Para feed, recortar fechado no pernil (fundo de bancada) |
+
+## Vídeos adicionados em 24/12/2026 (dona — bastidores da ceia de Natal)
+
+| Arquivo | Duração | Conteúdo | Uso |
+|---|---|---|---|
+| video-56-pernil-pururuca-assado-papel | 4 s | Close de peça de porco assada com pururuca brilhante + pedaço com casquinha, sobre papel (576x1024) | **apetite forte**: story assados, abertura de reels, capa (sem embalagem ✅) |
+| video-57-pernil-assado-bandeja-aluminio | 5 s | Pernil assado com cortes na capa, dourado, na bandeja de alumínio; balança aparece no fim (576x1024) | story assados / "a gente assa pra você" / reels (sem embalagem ✅; cortar antes da balança) |
+| video-58-encomendas-ceia-aluminio-etiquetas | 11 s | Bandejas da ceia fechadas no papel-alumínio com etiquetas, prontas para retirada (464x832) | bastidor/prova social "encomendas prontas". Etiquetas podem ter nome de cliente: não usar frame parado com etiqueta legível |
+| video-59-encomendas-ceia-embaladas-papel | 6 s | Pedidos embalados no papel do açougue + bandejas no alumínio, sobre a mesa (464x832) | prova social "saiu muita ceia daqui"; uso secundário (embalado, fundo de toalha) |
