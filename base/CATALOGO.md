@@ -106,3 +106,9 @@ ATENÇÃO (27/11, dona): o Mercadão NÃO vende "tábua de espetinho". As fotos 
 |---|---|---|
 | foto-77 | Deck no fim de tarde: mesa branca vazia em primeiro plano, mesas ocupadas sob o toldo com varal de luzinhas acesas ao fundo (960x1280, vertical). Rostos de clientes nítidos à esquerda | story happy hour / "tem mesa te esperando" — evitar em anúncio pago sem recorte |
 | foto-78 | Fachada com letreiro MERCADÃO DE CARNES legível, deck lotado, parede vermelha com máquinas de bala, céu azul e árvores (1280x960, horizontal) | **melhor foto institucional**: "onde nos achar", localização, capa de destaque "A Loja". Para feed, recortar 1:1 centrando letreiro + deck; para story, fundo #121212 + card do endereço |
+
+## Adicionados em 24/12/2026 (dona)
+
+| Arquivo | Conteúdo | Uso |
+|---|---|---|
+| foto-79 | Pernil assado inteiro com osso, casquinha dourada, segurado com luva preta; fundo de cozinha/bancada inox (900x1600, vertical) | story apetite / assados pra levar / bastidor. Para feed, recortar fechado no pernil (fundo de bancada) |
