@@ -190,3 +190,4 @@
 | 2026-12-24 | story vídeo (sem som) | video-56 (0–3,8 s) + video-57 (0–3,4 s) + video-58 (2–7 s) — bastidores da ceia, saiu muita ceia daqui, obrigado, amanhã 25/12 aberto até 13h | stories/2026-12-24-bastidores-ceia-obrigado.mp4 | 17903143533654314 |
 | 2026-12-26 | story vídeo (sem som) | video-41 (6–14 s, frangos/assados no forno) + video-23 (7–13 s, maionese vitrine) — sábado de assado pra levar + encomende frango/maionese | stories/2026-12-26-0900-sabado-assados-encomende.mp4 | 18131077667317829 |
 | 2026-12-26 | story vídeo (sem som) | video-04 (0–9 s, espetinhos frango e carne na brasa) — a partir das 11h30 espetinho, panceta e porção de carne assada | stories/2026-12-26-1115-sabado-espetinho-panceta-porcao-1130.mp4 | 18164099299512115 |
+| 2026-12-26 | story foto | foto-27 (espetinhos frango e coração na brasa) — fim de tarde na brasa, espetinho e panceta até 19h30 | stories/2026-12-26-1630-sabado-fim-de-tarde-brasa-ate-1930.jpg | 18100535774356719 |
