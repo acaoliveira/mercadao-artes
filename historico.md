@@ -192,3 +192,4 @@
 | 2026-12-26 | story vídeo (sem som) | video-04 (0–9 s, espetinhos frango e carne na brasa) — a partir das 11h30 espetinho, panceta e porção de carne assada | stories/2026-12-26-1115-sabado-espetinho-panceta-porcao-1130.mp4 | 18164099299512115 |
 | 2026-12-26 | story foto | foto-27 (espetinhos frango e coração na brasa) — fim de tarde na brasa, espetinho e panceta até 19h30 | stories/2026-12-26-1630-sabado-fim-de-tarde-brasa-ate-1930.jpg | 18100535774356719 |
 | 2026-12-27 | story vídeo (sem som) | video-43 (0–6 s, frangos dourando forno) + video-55 (14–21 s, carne assada fatiando) — domingo de assado pra levar + garanta frango/maionese | stories/2026-12-27-0845-domingo-assados-garanta-frango.mp4 | 17975636301198510 |
+| 2026-12-27 | story foto | foto-37 (espetinhos; domingo no almoço, na brasa até 13h30) | stories/2026-12-27-1030-espetinho-almoco-domingo.jpg | 18124787135591372 |
