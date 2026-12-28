@@ -196,3 +196,5 @@
 | 2026-12-27 | story foto | foto-34 (carne assada; última chamada, aberto até 13h30) | stories/2026-12-27-1200-ultima-chamada-1330.jpg | 18673365892052186 |
 | 2026-12-28 | story foto | foto-16 (curiosidade: caldinho vermelho não é sangue, é mioglobina) | stories/2026-12-28-1130-curiosidade-nao-e-sangue.jpg | 18481540006187878 |
 | 2026-12-28 | feed carrossel (4) | banco: Unsplash photo-1616252980327 (capa) + photo-1558030006 (slides 2–3) + arte da marca — churrasco da virada, quanto de carne por pessoa, sem preço | feed/2026-12-28-churrasco-virada-1..4.jpg | 18066926798650909 |
+| 2026-12-28 | story vídeo (sem som) | video-01 (0–8 s, espetinhos e hambúrguer na churrasqueira) — espetinho na brasa a partir das 17h | stories/2026-12-28-1630-espetinho-17h.mp4 | 18041676590662946 |
+| 2026-12-28 | story foto (aviso) | arte da marca + foto-78 (fachada) — horário de fim de ano: 31/12 até 13h, fechado 01–03/01, volta 04/01 (versão até 31/12) | base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg | 17883576366634708 |
