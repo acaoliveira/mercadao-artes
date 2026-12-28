@@ -194,3 +194,5 @@
 | 2026-12-27 | story vídeo (sem som) | video-43 (0–6 s, frangos dourando forno) + video-55 (14–21 s, carne assada fatiando) — domingo de assado pra levar + garanta frango/maionese | stories/2026-12-27-0845-domingo-assados-garanta-frango.mp4 | 17975636301198510 |
 | 2026-12-27 | story foto | foto-37 (espetinhos; domingo no almoço, na brasa até 13h30) | stories/2026-12-27-1030-espetinho-almoco-domingo.jpg | 18124787135591372 |
 | 2026-12-27 | story foto | foto-34 (carne assada; última chamada, aberto até 13h30) | stories/2026-12-27-1200-ultima-chamada-1330.jpg | 18673365892052186 |
+| 2026-12-28 | story foto | foto-16 (curiosidade: caldinho vermelho não é sangue, é mioglobina) | stories/2026-12-28-1130-curiosidade-nao-e-sangue.jpg | 18481540006187878 |
+| 2026-12-28 | feed carrossel (4) | banco: Unsplash photo-1616252980327 (capa) + photo-1558030006 (slides 2–3) + arte da marca — churrasco da virada, quanto de carne por pessoa, sem preço | feed/2026-12-28-churrasco-virada-1..4.jpg | 18066926798650909 |
