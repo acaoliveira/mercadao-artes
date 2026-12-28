@@ -14,7 +14,7 @@
 
 > 7. **NATAL 2026 (dona, 24/12):** 24/12 e 25/12 a casa abre só até **13h** (não 13h30). Sem espetinho em 24/12. Em 25/12 seguir a grade de feriado, mas falar "aberto até 13h" e não publicar nada depois das 12h.
 
-> 8. **FIM DE ANO 2026 (dona, 28/12):** 31/12 (quinta) abre só até **13h**. A casa FECHA de 01/01 a 03/01 e volta em **04/01 (segunda)**. Em 31/12: grade de feriado (tudo de manhã, "aberto até 13h", nada depois das 12h). De 01/01 a 03/01: não chamar ninguém pra casa — no máximo um story de "fechados, voltamos dia 04/01". Avisar o fechamento nos stories de 29/12 a 31/12.
+> 8. **FIM DE ANO 2026 (dona, 28/12):** 31/12 (quinta) abre só até **13h**. A casa FECHA de 01/01 a 03/01 e volta em **04/01 (segunda)**. Em 31/12: grade de feriado (tudo de manhã, "aberto até 13h", nada depois das 12h). De 01/01 a 03/01: não chamar ninguém pra casa — no máximo um story de "fechados, voltamos dia 04/01". Avisar o fechamento nos stories de 29/12 a 31/12. **Arte pronta (aprovada para uso diário a pedido da dona):** `base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg` (1080x1920) e `horario-fim-de-ano-feed.jpg` (1080x1350). Publicar 1 story por dia com ela de 28/12 a 03/01, no slot da manhã, além dos stories normais. A partir de 01/01 pode publicar só ela (casa fechada). A partir de 04/01: não usar mais.
 
 Material bruto para stories, feed e reels. Fotos em `base/fotos/`, vídeos em `base/videos/`.
 Ao usar um item, registre em `historico.md` (data, formato, arquivo). Não repita o mesmo
