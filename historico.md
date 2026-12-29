@@ -199,3 +199,4 @@
 | 2026-12-28 | story vídeo (sem som) | video-01 (0–8 s, espetinhos e hambúrguer na churrasqueira) — espetinho na brasa a partir das 17h | stories/2026-12-28-1630-espetinho-17h.mp4 | 18041676590662946 |
 | 2026-12-28 | story foto (aviso) | arte da marca + foto-78 (fachada) — horário de fim de ano: 31/12 até 13h, fechado 01–03/01, volta 04/01 (versão até 31/12) | base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg | 17883576366634708 |
 | 2026-12-28 | story foto | foto-30 (espetinhos; segunda à noite, a brasa tá acesa) | stories/2026-12-28-1930-espetinho-segunda-noite.jpg | 18662595736015137 |
+| 2026-12-29 | story vídeo (sem som) | video-20 (0–10 s, carnes temperadas balcão) — bastidor temperada na casa, leva pronta pra virada, 31/12 até 13h | stories/2026-12-29-1130-bastidor-temperada-virada.mp4 | 18083824190433781 |
