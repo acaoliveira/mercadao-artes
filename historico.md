@@ -202,3 +202,4 @@
 | 2026-12-29 | story vídeo (sem som) | video-20 (0–10 s, carnes temperadas balcão) — bastidor temperada na casa, leva pronta pra virada, 31/12 até 13h | stories/2026-12-29-1130-bastidor-temperada-virada.mp4 | 18083824190433781 |
 | 2026-12-29 | story foto | foto-03 (espetinhos carne e frango; espetinho na brasa a partir das 17h) | stories/2026-12-29-1630-espetinho-17h.jpg | 18061531043811981 |
 | 2026-12-29 | story foto (aviso) | arte oficial horário de fim de ano (31/12 até 13h, fechado 01–03/01, volta 04/01), publicado 16h35 após expirar o anterior | base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg | 18126570554075994 |
+| 2026-12-29 | story vídeo (sem som) | video-03 (espetinhos brasa, 7 s) — terça à noite, bora de espetinho, 31/12 até 13h | stories/2026-12-29-1930-espetinho-terca-noite.mp4 | 18124347986116008 |
