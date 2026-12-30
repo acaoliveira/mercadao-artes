@@ -207,3 +207,4 @@
 | 2026-12-30 | feed carrossel (3) | frames video-18 (panceta fatiando) + arte da marca — panceta pururuca, 4 segredos, sem preço | feed/2026-12-30-panceta-pururuca-1..3.jpg | 18086705846727943 |
 | 2026-12-30 | story vídeo (sem som) | video-13 (Denver cru, 0–11 s) — espetinho de Denver, hoje a partir das 17h | stories/2026-12-30-1630-espetinho-denver-17h.mp4 | 18031987955923326 |
 | 2026-12-30 | story foto (aviso) | arte oficial horário de fim de ano (31/12 até 13h, fechado 01–03/01, volta 04/01), publicado 16h40 após expirar o anterior | base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg | 18665788018006005 |
+| 2026-12-30 | story foto | foto-19 (espetinhos; quarta à noite, espetinho na brasa + 31/12 até 13h, fechado 01–03/01) | stories/2026-12-30-1930-espetinho-quarta-noite.jpg | 18146287804622321 |
