@@ -203,3 +203,5 @@
 | 2026-12-29 | story foto | foto-03 (espetinhos carne e frango; espetinho na brasa a partir das 17h) | stories/2026-12-29-1630-espetinho-17h.jpg | 18061531043811981 |
 | 2026-12-29 | story foto (aviso) | arte oficial horário de fim de ano (31/12 até 13h, fechado 01–03/01, volta 04/01), publicado 16h35 após expirar o anterior | base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg | 18126570554075994 |
 | 2026-12-29 | story vídeo (sem som) | video-03 (espetinhos brasa, 7 s) — terça à noite, bora de espetinho, 31/12 até 13h | stories/2026-12-29-1930-espetinho-terca-noite.mp4 | 18124347986116008 |
+| 2026-12-30 | story foto | foto-79 (pernil assado; porco na virada, tempera o pernil hoje à noite, 31/12 até 13h) | stories/2026-12-30-1130-porco-na-virada-pernil.jpg | 17887274403674990 |
+| 2026-12-30 | feed carrossel (3) | frames video-18 (panceta fatiando) + arte da marca — panceta pururuca, 4 segredos, sem preço | feed/2026-12-30-panceta-pururuca-1..3.jpg | 18086705846727943 |
