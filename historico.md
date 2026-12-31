@@ -208,3 +208,4 @@
 | 2026-12-30 | story vídeo (sem som) | video-13 (Denver cru, 0–11 s) — espetinho de Denver, hoje a partir das 17h | stories/2026-12-30-1630-espetinho-denver-17h.mp4 | 18031987955923326 |
 | 2026-12-30 | story foto (aviso) | arte oficial horário de fim de ano (31/12 até 13h, fechado 01–03/01, volta 04/01), publicado 16h40 após expirar o anterior | base/campanhas/fim-de-ano-2026/horario-fim-de-ano-story.jpg | 18665788018006005 |
 | 2026-12-30 | story foto | foto-19 (espetinhos; quarta à noite, espetinho na brasa + 31/12 até 13h, fechado 01–03/01) | stories/2026-12-30-1930-espetinho-quarta-noite.jpg | 18146287804622321 |
+| 2026-12-31 | story foto | foto-80 (panceta), foto-81 (frango), foto-82 (costela de porco), foto-83 (lombo), fotos da dona — ainda tem assado hoje, até 13h (pedido da dona) | stories/2026-12-31-0930-ainda-tem-assado-hoje.jpg | 18106893206540118 |
